@@ -1,0 +1,10 @@
+{
+  "provedor": "kokoro",
+  "kokoro": {
+    "voz": "pf_dora",
+    "velocidade": 1.0,
+    "modelo": "kokoro-v1.0.int8.onnx",
+    "vozes": "voices-v1.0.bin",
+    "whisper": ".voz/modelos/whisper-small"
+  }
+}

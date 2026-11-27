@@ -1,0 +1,218 @@
+[
+ {
+  "n": 1,
+  "texto": "A rua que você pisa não é feita de asfalto.",
+  "inicio": 0,
+  "fim": 2.54
+ },
+ {
+  "n": 2,
+  "texto": "Embaixo dela existem quatro camadas, e a de cima tem só uns quatro centímetros.",
+  "inicio": 2.86,
+  "fim": 7.52
+ },
+ {
+  "n": 3,
+  "texto": "Para descobrir como isso segura um caminhão, você vai construir uma rua.",
+  "inicio": 8.06,
+  "fim": 11.8
+ },
+ {
+  "n": 4,
+  "texto": "Primeiro, o chão.",
+  "inicio": 12.22,
+  "fim": 13.28
+ },
+ {
+  "n": 5,
+  "texto": "Você tira a terra mole e nivela o que sobrou.",
+  "inicio": 13.74,
+  "fim": 16.16
+ },
+ {
+  "n": 6,
+  "texto": "Depois passa um rolo pesado, bem devagar, até a terra ficar dura como concreto.",
+  "inicio": 16.54,
+  "fim": 21.08
+ },
+ {
+  "n": 7,
+  "texto": "Essa camada se chama subleito.",
+  "inicio": 21.58,
+  "fim": 23.32
+ },
+ {
+  "n": 8,
+  "texto": "Se ela ficar fofa, a rua afunda em poucos meses.",
+  "inicio": 23.74,
+  "fim": 26.36
+ },
+ {
+  "n": 9,
+  "texto": "Mas terra sozinha vira lama quando chove.",
+  "inicio": 26.9,
+  "fim": 29.32
+ },
+ {
+  "n": 10,
+  "texto": "Então você joga pedra britada por cima e compacta de novo.",
+  "inicio": 29.32,
+  "fim": 33.3
+ },
+ {
+  "n": 11,
+  "texto": "Essa é a sub-base, que segura a água antes que ela suba.",
+  "inicio": 33.64,
+  "fim": 36.66
+ },
+ {
+  "n": 12,
+  "texto": "Agora vem a base, com pedra escolhida e bem graduada.",
+  "inicio": 37.02,
+  "fim": 40.18
+ },
+ {
+  "n": 13,
+  "texto": "Ela espalha o peso das rodas por toda a largura da pista.",
+  "inicio": 40.58,
+  "fim": 43.66
+ },
+ {
+  "n": 14,
+  "texto": "Só que aparece um problema.",
+  "inicio": 44.02,
+  "fim": 45.48
+ },
+ {
+  "n": 15,
+  "texto": "O asfalto não gruda em pedra seca.",
+  "inicio": 46.08,
+  "fim": 48.06
+ },
+ {
+  "n": 16,
+  "texto": "Então um caminhão espargidor molha a base com um ligante preto.",
+  "inicio": 48.46,
+  "fim": 52.12
+ },
+ {
+  "n": 17,
+  "texto": "É essa cola que segura a capa no lugar quando você freia.",
+  "inicio": 52.38,
+  "fim": 55.48
+ },
+ {
+  "n": 18,
+  "texto": "E o asfalto nem nasce na rua.",
+  "inicio": 55.86,
+  "fim": 57.58
+ },
+ {
+  "n": 19,
+  "texto": "Ele é feito numa usina, misturando brita, areia e cimento asfáltico.",
+  "inicio": 57.58,
+  "fim": 62.02
+ },
+ {
+  "n": 20,
+  "texto": "Tudo é aquecido a mais de cento e cinquenta graus, para a massa ficar mole e fácil de espalhar.",
+  "inicio": 62.4,
+  "fim": 67.58
+ },
+ {
+  "n": 21,
+  "texto": "E aqui vai o dado que quase ninguém sabe.",
+  "inicio": 67.96,
+  "fim": 70.24
+ },
+ {
+  "n": 22,
+  "texto": "Essa massa é quase toda pedra: o ligante é só uns cinco por cento.",
+  "inicio": 70.74,
+  "fim": 74.16
+ },
+ {
+  "n": 23,
+  "texto": "Só que ela esfria rápido.",
+  "inicio": 74.16,
+  "fim": 76.06
+ },
+ {
+  "n": 24,
+  "texto": "Por isso o caminhão leva a carga coberta com lona, correndo contra o relógio.",
+  "inicio": 76.58,
+  "fim": 80.7
+ },
+ {
+  "n": 25,
+  "texto": "Na rua, a vibroacabadora recebe a massa e anda devagar.",
+  "inicio": 81.04,
+  "fim": 84.3
+ },
+ {
+  "n": 26,
+  "texto": "Ela deixa atrás de si uma faixa lisa, quente e uniforme.",
+  "inicio": 84.3,
+  "fim": 88.14
+ },
+ {
+  "n": 27,
+  "texto": "Mas ainda está fofa.",
+  "inicio": 88.36,
+  "fim": 89.74
+ },
+ {
+  "n": 28,
+  "texto": "Então entram os rolos compactadores, passando várias vezes.",
+  "inicio": 90.08,
+  "fim": 93.4
+ },
+ {
+  "n": 29,
+  "texto": "É agora, no calor, que o asfalto ganha a dureza que aguenta caminhão.",
+  "inicio": 93.96,
+  "fim": 97.36
+ },
+ {
+  "n": 30,
+  "texto": "E o controle é sério: o grau de compactação passa de noventa e cinco por cento.",
+  "inicio": 97.66,
+  "fim": 102.06
+ },
+ {
+  "n": 31,
+  "texto": "E tem um detalhe que quase ninguém repara.",
+  "inicio": 102.06,
+  "fim": 105.06
+ },
+ {
+  "n": 32,
+  "texto": "A rua é um pouco mais alta no meio.",
+  "inicio": 105.5,
+  "fim": 107.36
+ },
+ {
+  "n": 33,
+  "texto": "Esse caimento leva a água da chuva para o bueiro, e não para cima de você.",
+  "inicio": 107.84,
+  "fim": 111.76
+ },
+ {
+  "n": 34,
+  "texto": "No fim, o asfalto é só a casca de um sanduíche de terra e pedra.",
+  "inicio": 111.76,
+  "fim": 115.7
+ },
+ {
+  "n": 35,
+  "texto": "Agora me diz: você achava que a rua era só asfalto, ou já sabia das camadas?",
+  "inicio": 116.04,
+  "fim": 120.32
+ },
+ {
+  "n": 36,
+  "texto": "Comenta aqui embaixo.",
+  "inicio": 120.82,
+  "fim": 121.98
+ }
+]

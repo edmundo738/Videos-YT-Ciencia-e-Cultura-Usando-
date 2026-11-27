@@ -1,0 +1,11 @@
+{
+  "provedor": "kokoro",
+  "audio": "narracao.wav",
+  "duracao": 122.68,
+  "palavras": 373,
+  "frases": 36,
+  "voz": "pf_dora",
+  "coberturaTempos": 0.954,
+  "tempoSintese": 88.45,
+  "geradoEm": "2026-11-27T10:11:09.285Z"
+}
